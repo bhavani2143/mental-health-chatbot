@@ -2,7 +2,8 @@
 ### AI-Powered Emotional Support & Crisis Intervention System
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-GPT--Based-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Local LLM](https://img.shields.io/badge/Local%20LLM-2EA44F?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Console%20%7C%20Web--Ready-00C896?style=for-the-badge)
 
 > **Detecting distress. Delivering support. Saving lives.**
@@ -40,86 +41,110 @@
 
 ### 🚨 Crisis Detection in Action
 ![Chat](Chat.png)
-> When a user expresses distress, the bot instantly provides crisis hotlines across USA 🇺🇸, India 🇮🇳 and UK 🇬🇧
 
-### 📊 Mood Trends Dashboard
-![Mood Trends](chart.png)
-> Visual pie chart tracking sentiment across all conversations — negative, neutral, positive
+> When a user expresses distress, the bot instantly provides crisis hotlines across USA 🇺🇸, India 🇮🇳, UK 🇬🇧, and Canada 🇨🇦.
 
 ---
 
 ## ✨ Key Features
 
 | Feature | Description |
-|--------|-------------|
-| 🔴 **Emergency SOS Button** | Instantly connects users to emergency services during a crisis |
-| 🤝 **Trusted Contact System** | Alerts pre-configured trusted contacts when distress is detected |
-| ⏱️ **Conversation Timeout** | Auto-detects inactivity and follows up with safety check-ins |
-| 🩺 **Session Sharing With Therapist** | Securely shares conversation history with mental health professionals |
-| 📊 **Mood Trends Dashboard** | Visual analytics of emotional patterns over time |
-| 🃏 **Emergency Resource Card** | Instantly displays crisis hotlines across multiple countries |
+|---------|-------------|
+| 🔍 **Emotion Detection** | Analyzes user input to identify emotional state |
+| 🚨 **Crisis Alert System** | Detects suicidal keywords & triggers emergency resources |
+| 💬 **Conversational AI** | Natural, empathetic responses powered by a Local LLM |
+| 📊 **Mood Tracking** | Logs and tracks emotional patterns over time |
+| 🌍 **Global Crisis Resources** | Hotlines for USA, India, UK & Canada |
+| 🔐 **User Authentication** | Secure login system for personalized experience |
+| 🧠 **Sentiment Analysis** | Understands tone and emotional intensity |
 
 ---
 
 ## 🛠️ Tech Stack
 
-\`\`\`
-Language     →  Python 3.10+
-Editor       →  Visual Studio Code
-AI Engine    →  OpenAI GPT-based responses
-Libraries    →  time, openai (optional)
-Platform     →  Console-based (Scalable to Web/App)
-\`\`\`
+| Layer | Technology |
+|-------|-----------|
+| **Language** | Python 3.10+ |
+| **Backend** | Flask |
+| **AI Model** | Local LLM |
+| **Emotion Detection** | Keyword analysis + sentiment analysis |
+| **Mood Tracking** | Python data logging |
+| **Crisis Resources** | Static dataset (USA, India, UK, Canada) |
+| **Interface** | Console / Web-ready (Flask) |
+| **Version Control** | Git & GitHub |
 
 ---
 
-## 🚀 Getting Started
+## ⚙️ Setup Instructions
 
 ### Prerequisites
 - Python 3.10+
-- OpenAI API Key (optional for GPT responses)
+- Git
+- A Local LLM setup for generating responses
 
 ### Installation
 
-\`\`\`bash
-# Clone the repository
+```bash
 git clone https://github.com/bhavani2143/mental-health-chatbot.git
-
-# Navigate to project directory
 cd mental-health-chatbot
-
-# Install dependencies
 pip install -r requirements.txt
+```
 
-# Run the chatbot
+Configure your Local LLM model in the project settings, then run:
+
+```bash
 python main.py
-\`\`\`
+```
+
+---
+
+## 💡 How It Works
+
+1. User logs in securely
+2. User types a message describing how they feel
+3. System analyzes emotion and sentiment
+4. If crisis keywords are detected, emergency hotlines are displayed immediately
+5. Otherwise, the Local LLM generates a supportive, empathetic response
+6. Mood is logged for tracking emotional patterns over time
+
+---
+
+## 🌍 Crisis Resources
+
+| Country | Hotline |
+|---------|---------|
+| 🇺🇸 USA | 988 Suicide & Crisis Lifeline — Call/Text 988 |
+| 🇮🇳 India | iCall — 9152987821 |
+| 🇬🇧 UK | Samaritans — 116 123 |
+| 🇨🇦 Canada | Talk Suicide — 1-833-456-4566 |
 
 ---
 
 ## 🔮 Future Improvements
 
-- 🌐 Web & Mobile App Interface
-- 🤖 Fine-tuned Mental Health AI Model
-- 📊 Advanced Mood Tracking & Analytics Dashboard
-- 👥 Multi-language Support
-- 🔐 HIPAA-compliant Data Security
+- 📱 Mobile app version (React Native)
+- 🌐 Multi-language support
+- 📊 Mood analytics dashboard with charts
+- 🤝 Therapist booking integration
+- 🔔 Daily mood check-in reminders
+- 🧠 Improved emotion detection with a trained ML model
 
 ---
 
-## 💡 Why This Matters
+## ⚠️ Disclaimer
 
-> *"1 in 5 people worldwide experience a mental health condition. Most never get help."*
-
-This project was built with empathy at its core — to bridge the gap between someone in crisis and the help they need, instantly and without judgment.
+This chatbot is **not a substitute for professional mental health care**. If you or someone you know is in crisis, please contact a mental health professional or emergency services immediately.
 
 ---
 
 ## 👩‍💻 Author
 
-**Bhavani Devi Mulakala**
-[![GitHub](https://img.shields.io/badge/GitHub-bhavani2143-181717?style=flat&logo=github)](https://github.com/bhavani2143)
+**Bhavani Chowdary**
+- 🎓 B.S. Computer Science, Missouri State University (May 2025)
+- 💼 AI Engineer Intern, FastFlyrr
+- 🔗 [LinkedIn](https://www.linkedin.com/in/bhavani-chowdary/)
+- 📧 bhavanichowdary47@gmail.com
 
 ---
 
-⭐ **If this project helped you or inspired you, please give it a star!**
+> ⭐ If this project helped you or inspired you, please consider giving it a star!
